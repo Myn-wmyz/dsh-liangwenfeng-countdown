@@ -1,0 +1,51 @@
+{
+  "name": "@local/liangwenfeng-countdown",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "在梁文峰时期打开 DSH 时，用一个小弹窗显示距离梁文谷还有多久。",
+  "license": "MIT",
+  "author": "Myn-wmyz",
+  "homepage": "https://github.com/Myn-wmyz/dsh-liangwenfeng-countdown#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Myn-wmyz/dsh-liangwenfeng-countdown.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Myn-wmyz/dsh-liangwenfeng-countdown/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "countdown"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets",
+    "LICENSE",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

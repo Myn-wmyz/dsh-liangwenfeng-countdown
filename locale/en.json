@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Liang Wenfeng countdown",
+    "description": "When you open DSH during a Liang Wenfeng (peak) period, shows one dismissible bottom-right popup with a live countdown to Liang Wengu and hides it automatically at the end. Uses Beijing time: Monday–Friday 09:00–12:00 and 14:00–18:00, excluding Chinese public holidays (2026–2027 holidays built in). No network requests or stored data."
+  }
+}
